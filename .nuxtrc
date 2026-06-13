@@ -1,0 +1,2 @@
+setups.@nuxt/test-utils="4.0.3"
+@cdglib:registry=https://npm.your-company-registry.com/

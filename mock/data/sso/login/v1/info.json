@@ -1,0 +1,54 @@
+{
+  "user": {
+    "personalID": 1234567890123,
+    "chipID": "1101700203456",
+    "firstName": "สมชาย",
+    "middleName": "",
+    "lastName": "ใจดี",
+    "sex": 1,
+    "title": {
+      "description": {
+        "thai": {
+          "shortPrint": "นาย",
+          "fullPrint": "นาย"
+        },
+        "english": {
+          "shortPrint": "Mr.",
+          "fullPrint": "Mister"
+        }
+      },
+      "titleSex": 1
+    }
+  },
+  "boraEmployee": {
+    "rcode": {
+      "code": "1001",
+      "description": {
+        "thai": "สำนักบริหารการทะเบียน",
+        "english": "Bureau of Registration Administration"
+      },
+      "idCardDate": 20240101,
+      "parentRcode": 10,
+      "regionCode": 1,
+      "project3Date": 20240101,
+      "branch": {
+        "code": "BR001",
+        "description": {
+          "thai": "ส่วนพัฒนาระบบ",
+          "english": "System Development Division"
+        },
+        "type": 1
+      }
+    },
+    "job": 1,
+    "level": 7,
+    "db": "BORA_DB",
+    "place": "กรุงเทพมหานคร",
+    "position": "นักวิชาการคอมพิวเตอร์",
+    "positionManagement": "หัวหน้าทีมพัฒนาระบบ",
+    "workplace": {
+      "code": "WP001",
+      "description": "ศูนย์เทคโนโลยีสารสนเทศ"
+    }
+  }
+}

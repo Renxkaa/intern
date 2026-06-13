@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "~/*": ["../app/*", "../*"],
+      "@/*": ["../app/*", "../*"]
+    }
+  },
+  "include": ["../types", "../repositories", "../utils", "../layouts", "../pages", "../printouts"]
+}

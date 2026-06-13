@@ -1,0 +1,36 @@
+name: guideline-4
+
+services:
+  gateway:
+    image: nginx:1.26-alpine-slim
+    ports:
+      - "80:80"
+    volumes:
+      - ./gateway/nginx/conf.d/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [web, api-mock]
+    networks: [guideline-network]
+    restart: always
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./app:/app/app
+    depends_on:
+      - api-mock
+    networks: 
+      - guideline-network
+    restart: always
+
+  api-mock:
+    image: nginx:1.26-alpine-slim
+    volumes:
+      - ./mock/nginx-dev/conf.d/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./mock/data:/data:ro
+    networks: 
+      - guideline-network
+    restart: always
+
+networks:
+  guideline-network:

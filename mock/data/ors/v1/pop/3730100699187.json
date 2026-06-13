@@ -1,0 +1,36 @@
+{
+    "pid": 3730100699187,
+    "age": 51,
+    "dateOfBirth": 25180221,
+    "firstName": "ชานนท์",
+    "hid": 73010246021,
+    "lastName": "วิริยบุล",
+    "middleName": "",
+    "nationality": {
+        "code": 99,
+        "description": "ไทย"
+    },
+    "popStatus": {
+        "code": 0,
+        "description": "บุคคลนี้มีภูมิลำเนาอยู่ในบ้านนี้"
+    },
+    "sex": {
+        "code": 1,
+        "description": "ชาย"
+    },
+    "title": {
+        "code": 3,
+        "description": "นาย",
+        "titleSex": 1,
+        "titleMonkDescription": ""
+    },
+    "blood": {
+        "code": 2,
+        "description": "บี"
+    },
+    "addDate": 0,
+    "addStatus": {
+        "code": 0,
+        "description": "ปกติ"
+    }
+}

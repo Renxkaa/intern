@@ -1,0 +1,33 @@
+FROM oven/bun:1.3-alpine AS builder
+
+# Stage 1: ใช้ Bun ในการติดตั้ง Dependencies
+
+WORKDIR /app/
+
+ARG NPM_REPOSITORY
+ARG NPM_TOKEN_READONLY
+ENV NPM_REPOSITORY=$NPM_REPOSITORY
+ENV NPM_TOKEN_READONLY=$NPM_TOKEN_READONLY
+
+COPY package.json bun.lock tsconfig.json bunfig.toml ./
+
+RUN bun install --verbose
+
+COPY . .
+
+###############################################
+
+FROM node:22.19-alpine
+
+WORKDIR /app/
+
+COPY --from=builder /app/node_modules ./node_modules
+COPY --from=builder /app/package.json ./package.json
+COPY --from=builder /app/nuxt.config.ts ./nuxt.config.ts
+COPY --from=builder /app/vitest.config.mts ./vitest.config.mts
+COPY --from=builder /app/app ./app
+COPY --from=builder /app/tests ./tests
+
+EXPOSE 3000
+
+CMD ["npm", "run", "coverage"]

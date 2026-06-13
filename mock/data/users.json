@@ -1,0 +1,16 @@
+[
+  {
+    "userId": 1,
+    "fullName": "สมชาย ใจดี",
+    "email": "somchai@dopa.go.th",
+    "role": "นายทะเบียน",
+    "createdAt": "2024-01-01T08:00:00Z"
+  },
+  {
+    "userId": 2,
+    "fullName": "วันดี มีชัย",
+    "email": "wandee@dopa.go.th",
+    "role": "ผู้ปฏิบัติงาน",
+    "createdAt": "2024-02-15T08:00:00Z"
+  }
+]

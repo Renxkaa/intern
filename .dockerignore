@@ -1,0 +1,50 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Git
+.git
+.gitignore
+.gitlab-ci.yml
+
+# Docker (don't copy compose files)
+compose-dev.yml
+docker-compose*.yml
+
+# IDE / Editor
+.vscode
+.idea
+.fleet
+.DS_Store
+
+# Environment
+.env
+.env.*
+
+# Mock data (ใช้ volume mount ไม่ต้อง copy เข้า image)
+mock/
+
+# Gateway nginx config (ใช้ volume mount)
+gateway/
+
+# Test
+*.test.ts
+*.spec.ts
+coverage
+
+# Docs
+README.md
+
+# OS
+Thumbs.db
